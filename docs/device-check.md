@@ -1,8 +1,8 @@
-# Device Check — [Your Name]
+# Device Check — [ameer hussein]
 
 **Program:** AI.SPIRE Pre-Work
-**Date completed:** [YYYY-MM-DD]
-**GitHub username:** [your-github-username]
+**Date completed:** [2026-2-23]
+**GitHub username:** [ameer00]
 
 ---
 
@@ -10,36 +10,47 @@
 
 | Specification | Your value |
 |---------------|------------|
-| Operating System | (e.g., Windows 11 22H2, macOS 14.4, Ubuntu 22.04) |
-| OS Build / Version | |
-| RAM | (e.g., 16 GB) |
-| CPU Model | (e.g., Intel Core i7-12700H, Apple M2) |
-| CPU Cores | |
-| Free Disk Space | (e.g., 45 GB free) |
-| Internet Speed (Download) | (from speedtest.net — Mbps) |
+| Operating System | ( Windows 11 pro) |
+| OS Build / Version |  25H2 |
+| RAM | ( 16 GB) |
+| CPU Model | ( Intel i5-12500H) |
+| CPU Cores | Core i5 |
+| Free Disk Space | ( GB 228 free) |
+| Internet Speed (Download) | (134.32 — Mbps) |
 
 ---
 
 ## Evidence Checklist
 
-- [ ] Screenshot: OS version
-- [ ] Screenshot: RAM and CPU details
-- [ ] Screenshot: Free disk space
-- [ ] Screenshot: Internet speed test result
-- [ ] Screenshot: Admin rights confirmed
+- [ ] Screenshot: OS version  
+  ![OS version](gallery/Screenshot%202026-02-23%20133909.png)
 
+- [ ] Screenshot: RAM and CPU details  
+  ![RAM and CPU](gallery/Screenshot%202026-02-23%20133925.png)
+
+- [ ] Screenshot: Free disk space  
+  ![Disk space](gallery/Screenshot%202026-02-23%20133955.png)
+
+- [ ] Screenshot: Internet speed test result  
+  ![Internet speed](gallery/Screenshot%202026-02-23%20134040.png)
+
+- [ ] Screenshot: Admin rights confirmed  
+  ![Admin](gallery/Screenshot%202026-02-23%20142431.png)
 **Windows only:**
-- [ ] Screenshot: `wsl -l -v` output showing WSL 2
+- [ ] Screenshot: `wsl -l -v` output showing WSL 2  
+  ![Admin rights](gallery/Screenshot%202026-02-23%20134211.png)
+
 - [ ] Screenshot: `wsl --status` output
+  ![WSL 2 list](gallery/Screenshot%202026-02-23%20134255.png)
 
 ---
 
 ## Admin Rights Confirmation
 
-**Result:** [Paste command output, or write "Confirmed via System Settings"]
+**Result:** [Confirmed via System Settings]
 
 ---
 
 ## Device Notes
 
-[Any device issues, constraints, or concerns. Write "None" if everything checks out.]
+[None]
