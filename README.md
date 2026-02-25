@@ -1,8 +1,16 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/ACDS7X_C)
 # AI.SPIRE Pre-Work — Your Submission Repo for Day 1 and Day 2
 
 This is your first personal repository for the AI.SPIRE Pre-Work program.
 You will use it for Day 1 and Day 2 Pre-Work Assignments. 
+## About
 
+This Repository is for AI.SPIRE Pre-Work. My name is Rama Mathloni, and this repo documents my Git setup and workflow.
+
+## Setup
+```bash
+git clone https://github.com/LevelUp-Applied-AI/ramamathloni-dotcom-prework.git
+cd ramamathloni-dotcom-prework
 Note: the Assignment due date is today. The GitHub Classroom button above lists the last date that resubmissions are accepted. 
 
 ---
@@ -27,3 +35,7 @@ Configure the pull request:
 5. Your TA reviews and merges when everything passes
 
 6. Submit the Pull Request URL in the Text input in your Assignment in TalentLMS.
+
+ض
+Last update: Feb 2026
+
