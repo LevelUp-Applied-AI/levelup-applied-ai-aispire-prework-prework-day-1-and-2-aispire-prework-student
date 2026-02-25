@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/ACDS7X_C)
 # AI.SPIRE Pre-Work — Your Submission Repo for Day 1 and Day 2
 
 This is your first personal repository for the AI.SPIRE Pre-Work program.
@@ -27,3 +28,11 @@ Configure the pull request:
 5. Your TA reviews and merges when everything passes
 
 6. Submit the Pull Request URL in the Text input in your Assignment in TalentLMS.
+
+
+
+## When to Use Each
+
+- **Jupyter Notebook:** I choose it when I need interactive data explorers, to draw plots and add annotations between cells, or to build a report that displays results directly with effects and notes.
+
+- **Python Script:** I use it when I want to perform automatic top-down analysis, when I need to test the code using Pytest, or to benefit from reusing functions in other projects.
