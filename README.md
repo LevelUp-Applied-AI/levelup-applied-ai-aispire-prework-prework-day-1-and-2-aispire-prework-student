@@ -1,3 +1,5 @@
+About :
+This repository contains my work for Day 01 and Day 02 tasks. It documents the setup process, Git configuration, and foundational terminal workflows completed as part of the program requirements. The purpose of this repository is to demonstrate proper version control practices, structured documentation, and the successful completion of the assigned prework tasks.
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/ACDS7X_C)
 # AI.SPIRE Pre-Work — Your Submission Repo for Day 1 and Day 2
 
@@ -28,3 +30,18 @@ Configure the pull request:
 5. Your TA reviews and merges when everything passes
 
 6. Submit the Pull Request URL in the Text input in your Assignment in TalentLMS.
+
+
+Setup: 
+```bash
+git clone https://github.com/LevelUp-Applied-AI/MsDiala-prework.git
+cd <your-username>-prework
+Save the file when done.
+
+### 4. Commit each change separately
+
+Stage and commit `docs/git-setup.md` first:
+
+```bash
+git add docs/git-setup.md
+git commit -m "Add docs/git-setup.md with configured user identity"
